@@ -1,0 +1,2 @@
+Date,Product_ID,Price,Discount,Sales_Quantity,Is_Festival,Temperature,Notes,DayOfWeek,Is_Weekend,Sales_Lag_1,Sales_Lag_7,Rolling_7,Anomaly,Recommend_Stock
+2023-03-31,P007,55.0,5%,32,0,31.0,Spring warming,4,0,5.0,45.0,68.71428571428571,True,Decrease stock

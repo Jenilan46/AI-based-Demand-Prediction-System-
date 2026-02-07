@@ -1,0 +1,6 @@
+Date,Product_ID,Sales_Quantity,Rolling_7,Anomaly,Notes
+2023-02-05,P003,134,,True,Anomaly Spike
+2023-02-14,P002,60,,True,Valentine's Weekend
+2023-03-08,P004,150,,True,Holi Festival
+2023-03-20,P010,5,,True,Anomaly Drop
+2023-03-31,P007,32,,True,Spring warming

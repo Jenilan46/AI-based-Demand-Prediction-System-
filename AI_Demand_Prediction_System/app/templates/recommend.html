@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inventory Recommendations</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Recommended Inventory Levels</h2>
+    {% for table in tables %}
+        {{ table|safe }}
+    {% endfor %}
+    <a href="{{ url_for('upload') }}">Upload Another File</a>
+</body>
+</html>
